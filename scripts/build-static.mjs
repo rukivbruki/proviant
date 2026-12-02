@@ -4,7 +4,8 @@ import {createHash} from 'node:crypto';
 
 const read = name => fs.readFileSync(name,'utf8');
 const catalog = JSON.parse(read('data/catalog.json'));
-const prepared = fs.existsSync('data/qwen-briefs.json') ? JSON.parse(read('data/qwen-briefs.json')) : {};
+const briefs = fs.existsSync('data/qwen-briefs.json') ? JSON.parse(read('data/qwen-briefs.json')) : {};
+const prepared = Object.fromEntries(Object.entries(briefs).map(([id,{asOf,questions}])=>[id,{asOf,questions}]));
 const checks = JSON.parse(read('data/source-checks.json'));
 const digest = createHash('sha256').update(read('data/catalog.json')).digest('hex');
 if (digest !== checks.catalogSha256) throw Error('Обновите отчёт командой node scripts/collect-checks.mjs');

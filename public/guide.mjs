@@ -7,7 +7,7 @@ export function initTour(prepareCatalog) {
   const steps = [
     ['#start-guide','Задайте условия закупки','«Быстрый подбор» спросит, что вы закупаете, куда нужна доставка и какую партию или бюджет учитывать.'],
     ['#cards .choice','Сравните поставщиков','Отметьте до трёх компаний и откройте «Сравнение» вверху страницы. Минимальный заказ, цены и доставка окажутся рядом в одной таблице.'],
-    ['#cards .brief-shortcut','Подготовьтесь к звонку','Нажмите «Вопросы ИИ» со значком искры. Qwen 3.6 заранее подготовила вопросы по условиям этой компании. Под каждым вопросом есть ссылка на источник.']
+    ['#cards .brief-shortcut','Подготовьтесь к звонку','Нажмите «Вопросы ИИ» со значком искры. Откроются готовые вопросы для звонка. Рядом с каждым есть ссылки на условия поставщика.']
   ];
   let visibleSteps, index, target, restore, previousScroll;
   function position() {
@@ -16,6 +16,8 @@ export function initTour(prepareCatalog) {
     const width = document.documentElement.clientWidth;
     const height = document.documentElement.clientHeight;
     const edge = 12;
+    dialog.style.maxWidth = (width-2*edge)+'px';
+    dialog.style.maxHeight = Math.max(100,height-box.height-3*edge)+'px';
     const left = Math.max(edge,Math.min(box.left,width-dialog.offsetWidth-edge));
     const below = box.bottom+edge;
     const above = box.top-dialog.offsetHeight-edge;
@@ -33,8 +35,18 @@ export function initTour(prepareCatalog) {
     get('tour-text').textContent = text;
     get('tour-back').hidden = index===0;
     get('tour-next').textContent = index===visibleSteps.length-1 ? 'Готово' : 'Далее';
+    dialog.scrollTop = 0;
     target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
     position();
+    const box = target.getBoundingClientRect();
+    const popup = dialog.getBoundingClientRect();
+    if (popup.top<box.bottom+8 && popup.bottom>box.top-8) {
+      const gap = 12;
+      const offset = box.top-(popup.height+2*gap);
+      if(window.scrollY+offset>=0) window.scrollBy({top:offset,behavior:'instant'});
+      else window.scrollBy({top:box.bottom-(document.documentElement.clientHeight-popup.height-2*gap),behavior:'instant'});
+      position();
+    }
     get('tour-title').focus({preventScroll:true});
   }
   launch.addEventListener('click',()=>{

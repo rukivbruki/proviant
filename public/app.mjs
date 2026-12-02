@@ -121,15 +121,15 @@ function detail(id, show = true, trigger = document.activeElement) {
   const brief = `<section class="brief-section" aria-labelledby="brief-title">
     <h3 id="brief-title" class="modal-section" tabindex="-1">${aiIcon}Вопросы ИИ для первого звонка</h3>
     <p class="muted">${preparedBriefs[id]
-      ? 'Qwen 3.6 заранее подготовила вопросы по условиям поставщика на '+date(preparedBriefs[id].asOf||snapshot)
-      : 'Qwen 3.6 использует опубликованные условия поставщика.'}</p>
-    <button class="secondary" id="ask-qwen"${briefFirst?' hidden':''}>Разобрать условия с Qwen</button>
+      ? 'Вопросы ИИ подготовлены по условиям поставщика на '+date(preparedBriefs[id].asOf||snapshot)
+      : 'Вопросы составляются на основе опубликованных условий поставщика.'}</p>
+    <button class="secondary" id="show-ai-questions"${briefFirst?' hidden':''}>Подготовить вопросы ИИ</button>
     <div id="brief-result" aria-live="polite"></div>
   </section>`;
   $('detail-content').innerHTML = `
     <div class="modal-top">
       <div><div class="mini">${categories[s.category]}</div><h2 id="modal-title" tabindex="-1">${esc(s.name)}</h2></div>
-      <button class="x" id="close" aria-label="Закрыть карточку">×</button>
+      <button class="x" id="close" type="button" aria-label="Закрыть карточку"></button>
     </div>
     ${briefFirst ? brief : ''}
     <p class="detail-sub">${short(s, 'product')}</p>
@@ -160,15 +160,15 @@ function detail(id, show = true, trigger = document.activeElement) {
 }
 function showBrief(id) {
   if (active !== id || !$('brief-result')) return;
-  const button = $('ask-qwen');
+  const button = $('show-ai-questions');
   if (!aiBriefAvailable && !preparedBriefs[id]) {
     button.hidden = true;
-    $('brief-result').textContent = 'Для этой карточки пока нет проверенного AI-разбора. Можно подготовить запрос поставщику ниже.';
+    $('brief-result').textContent = 'Для этой карточки вопросы ИИ пока недоступны. Ниже можно подготовить запрос поставщику.';
     return;
   }
   const state = briefStates.get(id);
   button.disabled = state?.pending || Boolean(state?.questions);
-  button.textContent = state?.pending ? 'Qwen читает условия…' : state?.questions ? 'Вопросы подготовлены' : preparedBriefs[id] ? 'Показать вопросы Qwen' : 'Разобрать условия с Qwen';
+  button.textContent = state?.pending ? 'Готовим вопросы…' : state?.questions ? 'Вопросы подготовлены' : preparedBriefs[id] ? 'Показать вопросы ИИ' : 'Подготовить вопросы ИИ';
   const panel = $('brief-result');
   if (!state?.questions) {
     panel.textContent = state?.message || '';
@@ -192,7 +192,7 @@ function showBrief(id) {
   panel.replaceChildren(list);
 }
 
-async function askQwen(id) {
+async function openAiQuestions(id) {
   if (!id || briefStates.get(id)?.pending) return;
   if(preparedBriefs[id]){briefStates.set(id,preparedBriefs[id]);showBrief(id);return;}
   if(staticCatalog)return;
@@ -203,8 +203,8 @@ async function askQwen(id) {
     const result = await response.json();
     if (response.ok && Array.isArray(result.questions)) briefStates.set(id, result);
     else briefStates.set(id, {message:result.code === 'not_configured'
-      ? 'Для AI-разбора нужен доступ к Yandex AI Studio. Ниже доступен обычный запрос поставщику.'
-      : 'Qwen сейчас не ответил. Можно повторить запрос позже.'});
+      ? 'Вопросы ИИ пока недоступны. Ниже можно подготовить запрос поставщику.'
+      : 'Не удалось подготовить вопросы. Попробуйте чуть позже.'});
   } catch {
     briefStates.set(id, {message:'Не удалось получить ответ от модели. Попробуйте ещё раз.'});
   }
@@ -245,7 +245,7 @@ document.addEventListener('click',async e=>{
   if(b.id==='sort-info'){$('sort-help').hidden=!$('sort-help').hidden;b.setAttribute('aria-expanded',!$('sort-help').hidden)}
   if(b.id==='close')$('detail').close();
   if(b.id==='refresh')await refresh();
-  if(b.id==='ask-qwen')await askQwen(active);
+  if(b.id==='show-ai-questions')await openAiQuestions(active);
   if(b.id==='draft'){const s=suppliers.find(s=>s.id===active);$('rfq').hidden=false;$('rfq-text').value=inquiry(s,matchingReq(s));$('rfq-text').focus()}
   if(b.id==='copy-rfq'){try{await navigator.clipboard.writeText($('rfq-text').value);b.textContent='Скопировано'}catch{$('rfq-text').select();b.textContent='Текст выделен'}}
 });

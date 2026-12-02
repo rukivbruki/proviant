@@ -548,7 +548,7 @@ footer {
 dialog {
   border:1px solid var(--line);
   border-radius:15px;
-  max-width:min(720px,94vw);
+  max-width:min(720px,calc(100% - 32px));
   width:720px;
   color:var(--ink);
   padding:0;
@@ -564,9 +564,8 @@ dialog::backdrop {
   padding:clamp(20px,4vw,34px);
 }
 
-.modal-top {
-  align-items:flex-start;
-}
+.modal-top { align-items:flex-start; }
+.modal-top > div { min-width:0; overflow-wrap:anywhere; }
 
 .modal-top h2 {
   font:500 2rem/1.1 var(--serif);
@@ -574,12 +573,26 @@ dialog::backdrop {
 }
 
 .x {
-  font-size:1.4rem;
-  border:1px solid var(--line);
-  border-radius:6px;
-  padding:0 10px;
-  line-height:1.5;
+  display:grid;
+  place-items:center;
+  flex:none;
+  width:44px;
+  height:44px;
+  padding:0;
+  border:1px solid #788974;
+  border-radius:8px;
+  color:var(--green);
 }
+
+.x::before,.x::after {
+  content:"";
+  grid-area:1/1;
+  width:16px;
+  border-top:2px solid currentColor;
+  transform:rotate(45deg);
+}
+.x::after { transform:rotate(-45deg); }
+.x:hover { background:var(--pale); }
 
 .detail-sub {
   margin:12px 0;
@@ -847,7 +860,7 @@ textarea {
   .filters {
     position:static;
     display:grid;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:repeat(2,minmax(0,1fr));
     gap:0 10px;
     margin-bottom:21px;
   }
@@ -920,7 +933,7 @@ textarea {
     font-size:.72rem;
   }
   .hero h1 {
-    font-size:2.55rem;
+    font-size:clamp(2rem,8vw,2.55rem);
   }
 }
 
@@ -950,14 +963,14 @@ textarea {
 .guide-tips {padding-left:1.35rem}
 .guide-tips li+li {margin-top:.65rem}
 .guide-summary {background:var(--pale);padding:10px 12px;border-radius:6px}
-.guide-actions {justify-content:flex-end;margin-top:24px}
+.guide-actions {justify-content:flex-end;flex-wrap:wrap;margin-top:24px}
 .guide-actions .secondary {margin-right:auto}
 .guide-launch,.guide-actions button,.x,.open-btn,.primary,.secondary,.choice,.nav {min-height:44px}
 .x {min-width:44px}
 .title-btn,.text-btn,.ref,.source-link,.foot a {min-height:24px}
 .source-link,.foot a {display:inline-flex;align-items:center;gap:4px}
 .filters input,.filters select,textarea {border-color:#788974}
-.results,.supplier,.repo,.compare-table {min-width:0;overflow-wrap:anywhere}
+.results,.supplier,.repo,.compare-table,.brief-section,.data-list {min-width:0;overflow-wrap:anywhere}
 @media (max-width:650px) {
   .source-link {font-size:.85rem}
   .bar {padding-block:5px;column-gap:12px;row-gap:0}
@@ -965,6 +978,11 @@ textarea {
   .source-link span {display:none}
   .filters select {min-width:0}
   .hero {display:block}
+}
+@media (max-width:380px) {
+  .filters {grid-template-columns:minmax(0,1fr)}
+  .filters label[for=category],.filters label[for=city],.filters select {grid-area:auto}
+  .result-head {flex-wrap:wrap;row-gap:4px}
 }
 @media (forced-colors:active) {
   .status,.guide-option:has(:checked),.nav.active {border:1px solid CanvasText}
