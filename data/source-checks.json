@@ -1,0 +1,278 @@
+{
+  "checkedAt": "2026-12-02T23:11:20.476Z",
+  "byId": {
+    "impuls": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "fs-trade": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "natural-frozen": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "agropark": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "geovita": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "frozen-berry": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "lionpack": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "ipg": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "newpack": [
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      },
+      {
+        "status": "verified"
+      }
+    ],
+    "greenea": [
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      },
+      {
+        "status": "unavailable"
+      }
+    ]
+  },
+  "catalogSha256": "de602b9795f0488b206a12ebe6be9aa13e5f7c661777861682fdce4d8dae8477"
+}

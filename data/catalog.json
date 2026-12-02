@@ -1,0 +1,578 @@
+{
+  "asOf": "2026-12-02",
+  "suppliers": [
+    {
+      "id": "fs-trade",
+      "name": "FS Trade",
+      "category": "berries",
+      "url": "https://fs-trade.ru/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Замороженная клубника",
+          "match": "Клубника класс А",
+          "url": "https://fs-trade.ru/shop/yagodi/"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Доставка по Санкт-Петербургу",
+          "url": "https://fs-trade.ru/dostavka/"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "в любой город России"
+        },
+        {
+          "key": "location",
+          "value": "Склад в Санкт-Петербурге",
+          "match": "складе в Санкт-Петербурге",
+          "url": "https://fs-trade.ru/news/klubnika_ot_136_rub_za_kg/"
+        },
+        {
+          "key": "email",
+          "value": "office@fs-trade.ru",
+          "match": "office@fs-trade.ru"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (800) 350-94-48",
+          "match": "+7 (800) 350-94-48"
+        },
+        {
+          "key": "minimum",
+          "value": "500 кг по условиям на главной",
+          "match": "Минимальный заказ: 500 кг",
+          "threshold": {
+            "unit": "kg",
+            "negotiable": false
+          },
+          "capture": "order-kg"
+        },
+        {
+          "key": "price",
+          "value": "Клубника от 136 ₽/кг, предложение от 17 ноября 2026",
+          "match": "Клубника от 136 руб. за кг",
+          "url": "https://fs-trade.ru/news/klubnika_ot_136_rub_za_kg/"
+        },
+        {
+          "key": "delivery",
+          "value": "На странице доставки указан порог 200 кг по Петербургу. Для партии меньше 500 кг нужно подтверждение отдела продаж.",
+          "match": "Доставка по Санкт-Петербургу - от 200 кг",
+          "url": "https://fs-trade.ru/dostavka/",
+          "localDeliveryThreshold": {
+            "city": "Санкт-Петербург",
+            "unit": "kg"
+          }
+        },
+        {
+          "key": "documents",
+          "value": "Поставщик сообщает о сертификации продукции",
+          "match": "Все продукты сертифицированы"
+        }
+      ]
+    },
+    {
+      "id": "impuls",
+      "name": "Импульс",
+      "category": "berries",
+      "url": "https://umpuls.ru/shop/yagody",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Замороженная дикая клюква",
+          "match": "Клюква замороженная дикая Россия"
+        },
+        {
+          "key": "geography",
+          "value": "Москва",
+          "match": "Москва и область",
+          "url": "https://umpuls.ru/dostavka"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "вся Россия",
+          "url": "https://umpuls.ru/dostavka"
+        },
+        {
+          "key": "location",
+          "value": "Склад в Жуковском, Московская область",
+          "match": "Жуковский, МО",
+          "url": "https://umpuls.ru/contacts"
+        },
+        {
+          "key": "email",
+          "value": "info@umpuls.ru",
+          "match": "info@umpuls.ru",
+          "url": "https://umpuls.ru/contacts"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (495) 798-48-18",
+          "match": "+7 (495) 798-48-18",
+          "url": "https://umpuls.ru/contacts"
+        },
+        {
+          "key": "minimum",
+          "value": "От одного короба по Москве и области",
+          "match": "1 короб",
+          "url": "https://umpuls.ru/dostavka"
+        },
+        {
+          "key": "price",
+          "value": "Дикая клюква — 355 ₽/кг, итог зависит от объёма",
+          "match": "355 ₽",
+          "url": "https://umpuls.ru/products/klyukva-dikaia-rossiia"
+        },
+        {
+          "key": "delivery",
+          "value": "По Москве и области — бесплатно от одного короба",
+          "match": "Бесплатно от одной коробки",
+          "url": "https://umpuls.ru/dostavka"
+        },
+        {
+          "key": "documents",
+          "value": "В перечне документов к отгрузке есть паспорт качества партии",
+          "match": "Паспорт качества на партию",
+          "url": "https://umpuls.ru/dostavka"
+        }
+      ]
+    },
+    {
+      "id": "agropark",
+      "name": "Агропарк Санкт-Петербург",
+      "category": "berries",
+      "url": "https://agroparkspb.ru/zamorozhennie-produkti/zamorozhennie-yagodi-ovoshchi",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Замороженная клубника, малина и черника",
+          "match": "клубника, малина, черника"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "по СПб и ЛО"
+        },
+        {
+          "key": "location",
+          "value": "Петро-Славянка, Софийская ул., 151",
+          "match": "Софийская улица, 151"
+        },
+        {
+          "key": "email",
+          "value": "sale@agroparkspb.ru",
+          "match": "sale@agroparkspb.ru"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (812) 409-32-05",
+          "match": "+7 (812) 409-32-05"
+        },
+        {
+          "key": "price",
+          "value": "Клубника из Китая, упаковка 1 кг — 173 ₽",
+          "match": "173 руб.",
+          "url": "https://agroparkspb.ru/zamorozhennie-produkti/zamorozhennie-yagodi-ovoshchi/klubnika-zamorozhennaya-v-kart-up-kitay-1-kg"
+        },
+        {
+          "key": "delivery",
+          "value": "По Петербургу заявлена доставка в день заказа или на следующий",
+          "match": "в день заказа или на следующий день",
+          "url": "https://agroparkspb.ru/dostavka"
+        },
+        {
+          "key": "documents",
+          "value": "По данным поставщика, при отгрузке передаются сертификаты качества",
+          "match": "сертификаты качества",
+          "url": "https://agroparkspb.ru/dostavka"
+        }
+      ]
+    },
+    {
+      "id": "natural-frozen",
+      "name": "Натуральная Заморозка",
+      "category": "berries",
+      "url": "https://naturalfrozen.ru/yagody",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Замороженные вишня, малина и смородина",
+          "match": "вишню, малину, смородину"
+        },
+        {
+          "key": "geography",
+          "value": "Москва",
+          "match": "по Москве"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "РФ в целом"
+        },
+        {
+          "key": "location",
+          "value": "Москва",
+          "match": "г. Москва"
+        },
+        {
+          "key": "email",
+          "value": "zakaznz@yandex.ru",
+          "match": "zakaznz@yandex.ru"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (495) 108-58-67",
+          "match": "+7 (495) 108-58-67"
+        },
+        {
+          "key": "minimum",
+          "value": "Мелкий опт от паллеты 630 кг; контрактные условия индивидуальны",
+          "match": "630 кг)",
+          "threshold": {
+            "unit": "kg",
+            "negotiable": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "frozen-berry",
+      "name": "Фроузен Берри",
+      "category": "berries",
+      "url": "https://frozenberry.ru/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Весовая замороженная чёрная смородина",
+          "match": "Замороженная черная смородина",
+          "url": "https://frozenberry.ru/catalog/zamorozhennye-yagody-i-frukty-vesovye"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "с доставкой по России"
+        },
+        {
+          "key": "location",
+          "value": "Офис в Санкт-Петербурге",
+          "match": "Санкт-Петербург, Промышленная улица"
+        },
+        {
+          "key": "email",
+          "value": "s.gazizov@frozenberry.ru",
+          "match": "s.gazizov@frozenberry.ru"
+        },
+        {
+          "key": "phone",
+          "value": "8 (931) 375-05-48",
+          "match": "8 (931) 375-05-48"
+        },
+        {
+          "key": "price",
+          "value": "Чёрная смородина — 460 ₽/кг",
+          "match": "Замороженная черная смородина 460 ₽/кг",
+          "url": "https://frozenberry.ru/catalog/zamorozhennye-yagody-i-frukty-vesovye",
+          "capture": "currant-kg"
+        }
+      ]
+    },
+    {
+      "id": "geovita",
+      "name": "GEOVITA",
+      "category": "packaging",
+      "url": "https://geo-vita.com/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Пищевые контейнеры из сахарного тростника",
+          "match": "Контейнеры из сахарного тростника",
+          "url": "https://geo-vita.com/catalog/upakovka-na-vynos/kontejnery-iz-saxarnogo-trostnika/"
+        },
+        {
+          "key": "geography",
+          "value": "Москва",
+          "match": "Стоимость доставки по Москве",
+          "url": "https://geo-vita.com/dostavka/"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Стоимость доставки по Санкт-Петербургу",
+          "url": "https://geo-vita.com/dostavka/"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "по всей России",
+          "url": "https://geo-vita.com/dostavka/"
+        },
+        {
+          "key": "location",
+          "value": "Склад в Санкт-Петербурге, пр. Обуховской Обороны, 86, лит. М",
+          "match": "дом 86 Лит. М",
+          "url": "https://geo-vita.com/dostavka/"
+        },
+        {
+          "key": "minimum",
+          "value": "Для доставки по Москве и Санкт-Петербургу — 10 000 ₽",
+          "match": "Минимальная сумма заказа — 10 000 руб.",
+          "url": "https://geo-vita.com/dostavka/",
+          "threshold": {
+            "unit": "rub",
+            "negotiable": false,
+            "cities": [
+              "Москва",
+              "Санкт-Петербург"
+            ]
+          }
+        },
+        {
+          "key": "delivery",
+          "value": "Москва и область — 2–3 дня",
+          "match": "2-3-х дней",
+          "url": "https://geo-vita.com/dostavka/"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (495) 134-42-62",
+          "match": "(495) 134 42 62"
+        },
+        {
+          "key": "email",
+          "value": "promo@geo-vita.com",
+          "match": "promo@geo-vita.com",
+          "url": "https://geo-vita.com/catalog/upakovka-na-vynos/kontejnery-iz-saxarnogo-trostnika/"
+        }
+      ]
+    },
+    {
+      "id": "ipg",
+      "name": "АйПиДжи МСК",
+      "category": "packaging",
+      "url": "https://ipg-upakovka.ru/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Ланч-боксы, стаканы и контейнеры с крышками",
+          "match": "контейнеры с крышками"
+        },
+        {
+          "key": "geography",
+          "value": "Москва",
+          "match": "со складов в Москве"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Московской области, Санкт-Петербурге"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "поставки по всей России"
+        },
+        {
+          "key": "minimum",
+          "value": "Стандартные позиции — от одной заводской упаковки, в зависимости от региона и артикула",
+          "match": "от одной упаковочной единицы производителя"
+        },
+        {
+          "key": "delivery",
+          "value": "Для отправки в удалённые регионы возможна передача груза перевозчику заказчика",
+          "match": "до транспортных компаний, предложенных Заказчиками",
+          "url": "https://ipg-upakovka.ru/dostavka"
+        },
+        {
+          "key": "location",
+          "value": "Московская область, д. Картино, отдел продаж",
+          "match": "д. Картино, вл4с1",
+          "url": "https://ipg-upakovka.ru/kontaktnaya-informaciya"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (495) 122-22-72",
+          "match": "+7 495 122 22 72",
+          "url": "https://ipg-upakovka.ru/kontaktnaya-informaciya"
+        },
+        {
+          "key": "email",
+          "value": "info@ipg-upakovka.ru",
+          "match": "info@ipg-upakovka.ru",
+          "url": "https://ipg-upakovka.ru/kontaktnaya-informaciya"
+        }
+      ]
+    },
+    {
+      "id": "lionpack",
+      "name": "LionPack",
+      "category": "packaging",
+      "url": "https://lionpack.ru/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Бумажные контейнеры OneClick",
+          "match": "крафт/крафт, \"OneClick\"",
+          "url": "https://lionpack.ru/odnorazovyye-konteynery/bumazhnyye-konteynery/konteyner-bumazhnyy-kraft-kraft-100x85x45-250ml"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Старо-Петергофский пр. 40",
+          "url": "https://lionpack.ru/odnorazovyye-konteynery/bumazhnyye-konteynery/konteyner-bumazhnyy-kraft-kraft-100x85x45-250ml"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "Доставка по России",
+          "url": "https://lionpack.ru/dostavka"
+        },
+        {
+          "key": "minimum",
+          "value": "Для отправки по России транспортной компанией — 10 000 ₽",
+          "match": "Минимальная сумма заказа - 10.000р",
+          "url": "https://lionpack.ru/dostavka"
+        },
+        {
+          "key": "price",
+          "value": "OneClick 250 мл, крафт/крафт — 6,45 ₽/шт. при покупке упаковки 50 шт.",
+          "match": "6.45 р./шт.",
+          "url": "https://lionpack.ru/odnorazovyye-konteynery/bumazhnyye-konteynery/konteyner-bumazhnyy-kraft-kraft-100x85x45-250ml"
+        },
+        {
+          "key": "delivery",
+          "value": "Региональная отправка через ПЭК, «Деловые Линии» и других перевозчиков",
+          "match": "ТК Деловые Линии",
+          "url": "https://lionpack.ru/dostavka"
+        },
+        {
+          "key": "location",
+          "value": "Офис в Петербурге, Старо-Петергофский пр., 40",
+          "match": "Старо-Петергофский пр., д.40",
+          "url": "https://lionpack.ru/kontakty"
+        },
+        {
+          "key": "email",
+          "value": "shop@lionpack.ru",
+          "match": "shop@lionpack.ru",
+          "url": "https://lionpack.ru/kontakty"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (812) 980-54-32",
+          "match": "+7 (812) 980-54-32",
+          "url": "https://lionpack.ru/kontakty"
+        }
+      ]
+    },
+    {
+      "id": "greenea",
+      "name": "Greenea",
+      "category": "packaging",
+      "url": "https://greenea.ru/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Контейнеры для еды серии «КораБокс»",
+          "match": "КораБокс",
+          "url": "https://greenea.ru/product/konteyner-koraboks-korichnevyy-350-ml-/"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Курьерская доставка по Санкт-Петербургу",
+          "url": "https://greenea.ru/help/delivery/"
+        },
+        {
+          "key": "geography",
+          "value": "Россия",
+          "match": "отправляем заказы по всей России"
+        },
+        {
+          "key": "minimum",
+          "value": "Для оформления на сайте — 2 000 ₽",
+          "match": "на сайте — 2000 ₽",
+          "threshold": {
+            "unit": "rub",
+            "negotiable": false
+          }
+        },
+        {
+          "key": "price",
+          "value": "«КораБокс» 350 мл — 10,16 ₽/шт. при заказе 100–999 шт.",
+          "match": "10.16 руб./шт",
+          "url": "https://greenea.ru/product/konteyner-koraboks-korichnevyy-350-ml-/"
+        },
+        {
+          "key": "documents",
+          "value": "В разделе документов размещены декларации о соответствии. Применимость к конкретному артикулу нужно уточнить.",
+          "match": "Декларация о соответствии",
+          "url": "https://greenea.ru/company/licenses/"
+        },
+        {
+          "key": "delivery",
+          "value": "Свой курьер по Петербургу и ближайшей Ленобласти",
+          "match": "возим своим курьером"
+        },
+        {
+          "key": "location",
+          "value": "Петербург, склад на пр. Непокорённых, 63, корп. 2",
+          "match": "Калининская база"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (812) 467-88-66",
+          "match": "+7 (812) 467-88-66"
+        },
+        {
+          "key": "email",
+          "value": "sale@greenea.ru",
+          "match": "sale@greenea.ru"
+        }
+      ]
+    },
+    {
+      "id": "newpack",
+      "name": "Нью Пак СПБ",
+      "category": "packaging",
+      "url": "https://propackspb.ru/odnorazovye-kontejnery-dlya-edy/",
+      "facts": [
+        {
+          "key": "product",
+          "value": "Пищевые контейнеры, ланч-боксы и супницы",
+          "match": "супницы OneBowl"
+        },
+        {
+          "key": "geography",
+          "value": "Санкт-Петербург",
+          "match": "Доставка по Санкт-Петербургу"
+        },
+        {
+          "key": "delivery",
+          "value": "Внутри КАД доставка бесплатна от 2 500 ₽",
+          "match": "при заказе от 2 500 ₽"
+        },
+        {
+          "key": "location",
+          "value": "Санкт-Петербург, Митрофаньевское шоссе, 29Б",
+          "match": "Митрофаньевское шоссе 29Б",
+          "url": "https://propackspb.ru/kontakty/"
+        },
+        {
+          "key": "phone",
+          "value": "+7 (812) 448-50-85",
+          "match": "+7 (812) 448-50-85",
+          "url": "https://propackspb.ru/kontakty/"
+        },
+        {
+          "key": "email",
+          "value": "newpackspb@mail.ru",
+          "match": "newpackspb@mail.ru",
+          "url": "https://propackspb.ru/kontakty/"
+        }
+      ]
+    }
+  ]
+}
